@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Food Menu</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="hero">
+    <h1 class="main-title">🍕 MENU 🍔</h1>
+  </div>
+
+  <div class="container">
+    <div class="menu" id="menu"></div>
+    <button onclick="showCart()" class="view-cart">🛒 View Cart</button>
+  </div>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <h3>Total: ₹<span id="totalAmount">0</span></h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
